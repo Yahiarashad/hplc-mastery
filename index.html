@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Six live Friday sessions on HPLC: separation science, instrumentation, method control, pressure and retention time, troubleshooting and pharmaceutical QC investigation. Book on WhatsApp.">
+<title>HPLC Professional Mastery</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="HPLC Professional Mastery: six live Friday sessions">
+<meta property="og:description" content="Read every chromatogram like evidence. Six live online episodes, Fridays 20:00 KSA, from 25 Dec 2026. Register by email or WhatsApp the Pharma Pro team.">
+<meta property="og:image" content="thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--n0:#071A35;--n1:#0B1F3A;--n2:#12294a;--line:#23406b;--gold:#D4AF37;--teal:#1E9BB0;--ink:#F3F6FA;--mute:#A9B8CC;--red:#e0604f;--ok:#4cc38a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--n0);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+.ar{font-family:"Noto Kufi Arabic",Inter,sans-serif;direction:rtl}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,26,53,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{font-weight:800;letter-spacing:.02em;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand b{color:var(--gold)}
+nav{display:flex;gap:4px;margin-inline-start:16px;flex-wrap:wrap}
+nav a{color:var(--mute);text-decoration:none;padding:10px 10px;border-radius:8px;font-size:15px}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--n2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--gold);background:var(--gold);color:#0b1830;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn.danger{background:transparent;border-color:var(--red);color:var(--red)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+#menuBtn{display:none}
+@media(max-width:860px){#menuBtn{display:inline-flex}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--n0);flex-direction:column;padding:8px 20px 16px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:12px}}
+.hero{background:var(--n1);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.kick{color:var(--gold);font-weight:600;font-size:14px;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 14px;font-weight:800}
+h3{margin:0 0 6px;font-size:19px}
+.lead{font-size:18px;color:var(--mute);max-width:60ch}
+.sig{color:var(--gold);font-weight:700;margin:22px 0}
+.hero img{width:100%;height:auto;aspect-ratio:1400/788;object-fit:contain;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--n1)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{background:var(--n2);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ep{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.ep:first-of-type{border-top:0}
+.thumb{width:120px;aspect-ratio:16/9;border-radius:8px;border:1px solid var(--line);background:var(--n0);display:grid;place-items:center;overflow:hidden;position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.locked img{filter:blur(3px) brightness(.55)}
+.thumb .no{font-weight:800;font-size:28px;color:var(--line)}
+.lock{position:absolute;inset:auto 6px 6px auto;background:rgba(7,26,53,.9);border:1px solid var(--gold);color:var(--gold);font-size:11px;padding:1px 6px;border-radius:6px}
+@media(max-width:620px){.ep{grid-template-columns:88px minmax(0,1fr)}.ep .when{grid-column:2}.thumb{width:88px}}
+.when{color:var(--mute);font-size:14px;text-align:end}
+@media(max-width:620px){.when{text-align:start}}
+.price{display:flex;gap:18px;flex-wrap:wrap}
+.price .card{flex:1 1 180px;text-align:center}
+.price b{display:block;font-size:40px;color:var(--gold);line-height:1.1}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{padding-block:6px;padding-inline-start:28px;position:relative}
+.ticks li::before{content:"";position:absolute;inset-inline-start:4px;top:14px;width:12px;height:6px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+footer{padding:36px 0;color:var(--mute);font-size:14px}
+.note{font-size:13px;color:var(--mute)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.pill.ok{border-color:var(--ok);color:var(--ok)}.pill.gold{border-color:var(--gold);color:var(--gold)}.pill.bad{border-color:var(--red);color:var(--red)}
+
+.hero{background:radial-gradient(900px 500px at 85% 10%,rgba(30,155,176,.35),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(212,175,55,.22),transparent 60%),radial-gradient(600px 400px at 60% 90%,rgba(255,122,89,.18),transparent 60%),var(--n1);position:relative;overflow:hidden}
+.grad{background:linear-gradient(90deg,#F5D76E,#D4AF37 35%,#3FD0E0 70%,#8B7CF6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chroma{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,#0d2547,#071A35);box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(63,208,224,.08) inset}
+.chroma .trace{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 5.5s ease-in-out infinite}
+.chroma .dot{animation:flow 6s linear infinite}
+@keyframes draw{0%{stroke-dashoffset:1400}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(520px)}}
+@media(prefers-reduced-motion:reduce){.chroma .trace{animation:none;stroke-dashoffset:0}.chroma .dot{animation:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.oc{border-top:4px solid var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 14%,var(--n2)),var(--n2) 70%)}
+.oc .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 22%,transparent);color:var(--c);margin-bottom:12px}
+.ep .thumb{border-color:var(--c)}
+.ep .thumb .no{color:var(--c);opacity:.9}
+.ep .pill{border-color:var(--c);color:var(--c)}
+.band{background:linear-gradient(120deg,#0e2b52,#071A35 55%,#1a1f4a)}
+.stat{font-size:44px;font-weight:800;line-height:1}
+.reg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+@media(max-width:860px){.reg{grid-template-columns:minmax(0,1fr)}}
+html[lang=ar] body{font-family:"Noto Sans Arabic",Inter,system-ui,sans-serif}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .btn,html[lang=ar] .kick,html[lang=ar] .sig{font-family:"Noto Kufi Arabic","Noto Sans Arabic",Inter,sans-serif}
+html[lang=ar] h1{line-height:1.35}html[lang=ar] h2{line-height:1.35}
+html[lang=ar] .ar.lead{display:none}
+html[lang=ar] .chroma,html[lang=ar] .ep .when,html[lang=ar] code{direction:ltr}
+[dir=rtl] .lock{inset:auto auto 6px 6px}
+@media(max-width:480px){.brand{white-space:normal;font-size:15px;line-height:1.15;flex:1 1 auto}}
+.wa{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.btn.wa-b{background:#25D366;border-color:#25D366;color:#06301a}
+.wa-b span{direction:ltr;unicode-bidi:isolate}
+/* portal */
+#portal{display:none;min-height:80vh}
+body.portal #portal{display:block}body.portal #public{display:none}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line)}
+.tabs button{flex:none;background:transparent;border:1px solid var(--line);color:var(--mute);border-radius:99px;min-height:40px;padding:0 14px;font:500 14px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#0b1830}
+.panel{padding:24px 0 60px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+input,select,textarea{font:16px Inter,sans-serif;background:var(--n0);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px;width:100%}
+label{display:block;font-size:14px;color:var(--mute);margin:10px 0 4px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.row>*{flex:1 1 180px}
+.row>.btn{flex:none}
+.q{padding:14px 0;border-top:1px solid var(--line)}
+.q .opts label{display:flex;gap:10px;align-items:center;color:var(--ink);margin:6px 0;cursor:pointer}
+.q .opts input{width:20px;min-height:20px}
+.msg{padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--n2);margin:12px 0}
+.msg.bad{border-color:var(--red)}.msg.ok{border-color:var(--ok)}
+.scroll{overflow-x:auto}
+code{overflow-wrap:anywhere;color:var(--gold)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">HPLC <b>Professional Mastery</b></a>
+  <button class="btn ghost sm" id="langBtn" lang="ar" style="margin-inline-start:auto;font-family:'Noto Sans Arabic',Inter,sans-serif" aria-label="Switch language">عربي</button>
+  <button class="btn ghost sm" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#outcomes">Outcomes</a><a href="#curriculum">Episodes</a><a href="#schedule">Schedule</a><a href="#register">Register</a>
+  </nav>
+</div></header>
+
+<div id="public">
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="kick">Six-episode live course · Fridays · Online</p>
+    <h1>Read every chromatogram <span class="grad">like evidence.</span></h1>
+    <p class="lead">From the flow path to the final decision: separation science, instrumentation, method control, pressure and retention time, troubleshooting and pharmaceutical investigation.</p>
+    <p class="ar lead" style="text-align:right">افهم الفصل قبل ما تفسّر النتيجة</p>
+    <div class="chips"><span class="chip" style="color:#F5D76E">6 live episodes</span><span class="chip" style="color:#3FD0E0">135 minutes each</span><span class="chip" style="color:#FF9A7A">3 assessment routes</span><span class="chip" style="color:#B3A8FF">Your own results</span></div>
+    <p class="sig">DON'T GUESS. FOLLOW THE EVIDENCE.</p>
+    <div class="row" style="max-width:460px"><a class="btn" href="#register">Register now</a><a class="btn ghost" href="#curriculum">See the six episodes</a></div>
+    <p class="note" style="margin:16px 0 4px">To book your seat or ask a question, message the Pharma Pro team on WhatsApp:</p>
+    <div class="wa"><a class="btn wa-b sm" href="https://wa.me/966509189474" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg><span>+966 50 918 9474</span></a><a class="btn wa-b sm" href="https://wa.me/201550252259" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg><span>+20 155 025 2259</span></a></div>
+  </div>
+  <figure style="margin:0">
+    <svg class="chroma" viewBox="0 0 600 400" role="img" aria-label="Animated chromatogram: sample bands travel through a column and three coloured peaks are drawn on a time axis">
+      <defs><linearGradient id="col" x1="0" x2="1"><stop offset="0" stop-color="#1c3b66"/><stop offset="1" stop-color="#12294a"/></linearGradient>
+      <linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#3FD0E0"/><stop offset=".5" stop-color="#F5D76E"/><stop offset="1" stop-color="#FF7A59"/></linearGradient></defs>
+      <text x="30" y="40" fill="#A9B8CC" font-size="13" font-family="Inter" font-weight="600">COLUMN</text>
+      <rect x="30" y="52" width="540" height="56" rx="10" fill="url(#col)" stroke="#2c4f80"/>
+      <g opacity=".95">
+        <g class="dot"><circle cx="40" cy="70" r="5" fill="#3FD0E0"/><circle cx="52" cy="88" r="4" fill="#3FD0E0"/><circle cx="46" cy="80" r="3" fill="#3FD0E0"/></g>
+        <g class="dot" style="animation-duration:8s"><circle cx="40" cy="78" r="5" fill="#F5D76E"/><circle cx="50" cy="66" r="4" fill="#F5D76E"/><circle cx="44" cy="94" r="3" fill="#F5D76E"/></g>
+        <g class="dot" style="animation-duration:11s"><circle cx="42" cy="72" r="5" fill="#FF7A59"/><circle cx="48" cy="90" r="4" fill="#FF7A59"/></g>
+      </g>
+      <text x="30" y="150" fill="#A9B8CC" font-size="13" font-family="Inter" font-weight="600">SIGNAL</text>
+      <line x1="30" y1="350" x2="570" y2="350" stroke="#2c4f80" stroke-width="2"/>
+      <line x1="30" y1="160" x2="30" y2="350" stroke="#2c4f80" stroke-width="2"/>
+      <path class="trace" d="M30 348 L120 348 C150 348 155 190 170 190 C185 190 190 348 220 348 L290 348 C320 348 330 240 345 240 C360 240 368 348 395 348 L440 348 C462 348 470 280 482 280 C494 280 502 348 525 348 L570 348" fill="none" stroke="url(#tr)" stroke-width="4" stroke-linecap="round"/>
+      <text x="152" y="180" fill="#3FD0E0" font-size="12" font-family="Inter" font-weight="700">less retained</text>
+      <text x="440" y="270" fill="#FF7A59" font-size="12" font-family="Inter" font-weight="700">more retained</text>
+      <text x="520" y="376" fill="#A9B8CC" font-size="12" font-family="Inter">time →</text>
+    </svg>
+    <figcaption class="cap">Different interactions with the column, different retention times: the idea every episode builds on.</figcaption>
+  </figure>
+</div></div>
+
+<section id="outcomes"><div class="wrap">
+  <h2>What you will be able to do</h2>
+  <div class="grid" style="margin-top:22px" id="outs"></div>
+</div></section>
+
+<section class="band"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;align-items:center">
+  <div>
+    <p class="kick">Inside an episode</p>
+    <h2>Documentary-style slides, built from original schematics</h2>
+    <p class="lead">Every concept is shown as a mechanism you can follow, then tested on a real QC case.</p>
+    <div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px">
+      <div><div class="stat" style="color:#F5D76E">30</div><span class="note">slides per episode</span></div>
+      <div><div class="stat" style="color:#3FD0E0">100</div><span class="note">marks per assessment</span></div>
+      <div><div class="stat" style="color:#FF9A7A">3</div><span class="note">routes to choose</span></div>
+    </div>
+  </div>
+  <figure style="margin:0">
+    <img src="hero-s07.jpg" alt="Episode 01 slide: conceptual packed column showing a more retained gold band and a less retained teal band, with their two peaks on a time axis" width="1400" height="788" style="width:100%;height:auto;aspect-ratio:1400/788;border-radius:14px;border:1px solid var(--line)">
+    <figcaption class="cap">Episode 01, slide 7: why compounds elute at different times.</figcaption>
+  </figure>
+</div></section>
+
+<section class="alt" id="curriculum"><div class="wrap">
+  <h2>Six episodes, one documentary series</h2>
+  <p class="lead">Each live session runs 135 minutes and ends with a 100-mark assessment on one of three routes: Foundation, Professional or Advanced.</p>
+  <div id="eps" style="margin-top:18px"></div>
+  <p class="note">Lecture materials unlock for enrolled trainees after each session. Previews stay locked on this page.</p>
+</div></section>
+
+<section id="schedule"><div class="wrap">
+  <h2>Every Friday, 20:00–22:15 Riyadh time</h2>
+  <p class="lead">Six weekly live sessions. Dates follow course order and can still change.</p>
+  <div class="scroll" style="margin-top:16px"><table class="stack"><thead><tr><th>Date</th><th>Episode</th><th>Materials unlock</th></tr></thead><tbody id="schedRows"></tbody></table></div>
+</div></section>
+
+<section class="alt" id="register"><div class="wrap reg">
+  <div>
+    <h2>Book your seat</h2>
+    <p class="lead">Register by email, or book directly with the Pharma Pro team on WhatsApp.</p>
+        <div class="card" style="margin-top:16px;border-color:#25D366"><h3>Book your seat on WhatsApp</h3><p class="note">For booking, questions and enquiries, message the Pharma Pro team:</p>
+    <div class="wa"><a class="btn wa-b" href="https://wa.me/966509189474" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg><span>+966 50 918 9474</span></a><a class="btn wa-b" href="https://wa.me/201550252259" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg><span>+20 155 025 2259</span></a></div></div>
+  </div>
+  <form id="regForm" class="card" novalidate>
+    <h3>Register by email</h3>
+    <p class="note">Fill in your details: your email app opens a ready message to <b dir="ltr">yehiarashad@gmail.com</b>. Press send and we confirm your seat.</p>
+    <div class="row"><div><label for="rName">Full name</label><input id="rName" autocomplete="name" maxlength="120" required></div>
+    <div><label for="rEmail">Email</label><input id="rEmail" type="email" autocomplete="email" maxlength="160" required></div></div>
+    <div class="row"><div><label for="rPhone">Mobile / WhatsApp</label><input id="rPhone" type="tel" autocomplete="tel" maxlength="30"></div>
+    <div><label for="rCountry">Country</label><select id="rCountry"><option value="">Choose</option><option value="Egypt">Egypt</option><option value="Saudi Arabia">Saudi Arabia</option><option value="Other">Other</option></select></div></div>
+    <div class="row"><div><label for="rOrg">Company / university</label><input id="rOrg" maxlength="120"></div>
+    <div><label for="rRoute">Your level</label><select id="rRoute"><option value="">Not sure</option><option value="Foundation">Foundation</option><option value="Professional">Professional</option><option value="Advanced">Advanced</option></select></div></div>
+    <p><button class="btn" type="submit" id="rBtn">Prepare my registration email</button></p>
+    <p id="rMsg" class="note" role="status"></p>
+    <div id="rDone" hidden class="msg ok"><b>Your registration email is ready.</b>
+      <div class="row" style="margin-top:10px"><a class="btn" id="rMail" href="#">Open my email app</a><button class="btn ghost" type="button" id="rCopy">Copy the message</button></div>
+      <p class="note">If your email app does not open, copy the message and send it to <b dir="ltr">yehiarashad@gmail.com</b>, or book on WhatsApp.</p></div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b class="grad">DON'T GUESS. FOLLOW THE EVIDENCE.</b></p>
+  <p>HPLC Professional Mastery · Yahia QC Academy × Pharma Pro<span id="buildId" hidden></span></p>
+</div></footer>
+</div>
+
+
+
+<script src="public.js"></script>
+</body>
+</html>
