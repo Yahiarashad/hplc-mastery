@@ -1,5 +1,5 @@
 {
-const BUILD = "public-1.0";
+const BUILD = "public-1.1";
 const TZ = "Asia/Riyadh";
 const LECTURES = [
   {id:"L01", title:"HPLC Fundamentals & Separation Science", date:"2026-12-25", cover:"cover-l01.jpg"},
@@ -133,25 +133,4 @@ nav.addEventListener("click", e => { if (e.target.closest("a")) { nav.classList.
 
 
 
-/* ---------- registration by email (no server) ---------- */
-const REG_TO = "yehiarashad@gmail.com";
-const EMAIL_RE = /^[^\s@<>()]{1,64}@[^\s@<>()]{1,180}\.[a-z]{2,24}$/i;
-let regText = "";
-$("regForm").addEventListener("submit", e => {
-  e.preventDefault();
-  const m = $("rMsg"), v = {name:$("rName").value.trim(), email:$("rEmail").value.trim(), phone:$("rPhone").value.trim(), country:$("rCountry").value, org:$("rOrg").value.trim(), level:$("rRoute").value};
-  if (v.name.length < 3) { m.textContent = t("Please write your full name."); $("rName").focus(); return; }
-  if (!EMAIL_RE.test(v.email)) { m.textContent = t("Please check your email address."); $("rEmail").focus(); return; }
-  if (v.phone && !/^[+\d][\d\s-]{5,28}$/.test(v.phone)) { m.textContent = t("Please check your phone number."); $("rPhone").focus(); return; }
-  m.textContent = "";
-  regText = `HPLC Professional Mastery — registration\n\nFull name: ${v.name}\nEmail: ${v.email}\nMobile / WhatsApp: ${v.phone || "-"}\nCountry: ${v.country || "-"}\nCompany / university: ${v.org || "-"}\nLevel: ${v.level || "Not sure"}\n`;
-  const subject = "HPLC Mastery registration: " + v.name;
-  $("rMail").href = "mailto:" + REG_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(regText);
-  $("rDone").hidden = false;
-  $("rMail").focus();
-});
-$("rCopy").addEventListener("click", async () => {
-  try { await navigator.clipboard.writeText("To: " + REG_TO + "\n\n" + regText); $("rMsg").textContent = t("Copied. Paste it in an email to yehiarashad@gmail.com."); }
-  catch { $("rMsg").textContent = t("Copy was blocked; please write the details in an email."); }
-});
 }
